@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Downloaded MNIST cache (~11MB, regenerated automatically by
+# scratch/mnist_loader.py / pytorch/mnist_loader_torch.py on first run)
+data/
+
+# Python bytecode/caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS cruft
+.DS_Store
+
+# Editor/IDE
+.vscode/
+.idea/
